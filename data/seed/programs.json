@@ -1,0 +1,26 @@
+[
+  {
+    "college_code": "DEV001",
+    "name": "Computer Science and Engineering",
+    "degree": "B.Tech",
+    "branch": "CSE",
+    "duration_years": 4,
+    "total_seats": 60
+  },
+  {
+    "college_code": "DEV001",
+    "name": "Electronics and Communication Engineering",
+    "degree": "B.Tech",
+    "branch": "ECE",
+    "duration_years": 4,
+    "total_seats": 60
+  },
+  {
+    "college_code": "DEV002",
+    "name": "Computer Science and Engineering",
+    "degree": "B.Tech",
+    "branch": "CSE",
+    "duration_years": 4,
+    "total_seats": 60
+  }
+]

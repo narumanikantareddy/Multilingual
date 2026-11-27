@@ -1,0 +1,50 @@
+[
+  {
+    "program_id": 1,
+    "qualification": "12th",
+    "minimum_percentage": 60,
+    "minimum_cgpa": null,
+    "maximum_age": null,
+    "required_subjects": "Mathematics,Physics",
+    "entrance_exam": "JEE Main",
+    "category": "General",
+    "admission_type": "Engineering",
+    "nationality_requirement": "Indian",
+    "rule_description": "Development rule: candidate must have completed 12th with at least 60% and studied Mathematics and Physics.",
+    "valid_from": "2026-01-01T00:00:00",
+    "valid_until": "2027-12-31T23:59:59",
+    "source_document": "DEVELOPMENT_DATA"
+  },
+  {
+    "program_id": 2,
+    "qualification": "12th",
+    "minimum_percentage": 55,
+    "minimum_cgpa": null,
+    "maximum_age": null,
+    "required_subjects": "Mathematics,Physics",
+    "entrance_exam": "JEE Main",
+    "category": "General",
+    "admission_type": "Engineering",
+    "nationality_requirement": "Indian",
+    "rule_description": "Development rule: candidate must have completed 12th with at least 55% and studied Mathematics and Physics.",
+    "valid_from": "2026-01-01T00:00:00",
+    "valid_until": "2027-12-31T23:59:59",
+    "source_document": "DEVELOPMENT_DATA"
+  },
+  {
+    "program_id": 3,
+    "qualification": "12th",
+    "minimum_percentage": 60,
+    "minimum_cgpa": null,
+    "maximum_age": null,
+    "required_subjects": "Mathematics,Physics",
+    "entrance_exam": "JEE Main",
+    "category": "General",
+    "admission_type": "Engineering",
+    "nationality_requirement": "Indian",
+    "rule_description": "Development rule: candidate must have completed 12th with at least 60% and studied Mathematics and Physics.",
+    "valid_from": "2026-01-01T00:00:00",
+    "valid_until": "2027-12-31T23:59:59",
+    "source_document": "DEVELOPMENT_DATA"
+  }
+]

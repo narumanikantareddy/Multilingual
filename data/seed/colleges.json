@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Development College of Engineering",
+    "code": "DEV001",
+    "description": "Development dataset institution for testing the admission navigator.",
+    "state_code": "AP",
+    "district": "Test District",
+    "city": "Test City",
+    "college_type": "Engineering",
+    "ownership": "Development",
+    "website": "https://example.com",
+    "hostel_available": true,
+    "transport_available": true
+  },
+  {
+    "name": "Development Institute of Technology",
+    "code": "DEV002",
+    "description": "Development dataset institution for testing the admission navigator.",
+    "state_code": "TS",
+    "district": "Test District",
+    "city": "Test City",
+    "college_type": "Engineering",
+    "ownership": "Development",
+    "website": "https://example.com",
+    "hostel_available": true,
+    "transport_available": false
+  }
+]
